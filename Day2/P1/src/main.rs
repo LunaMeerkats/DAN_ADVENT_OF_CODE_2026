@@ -16,15 +16,12 @@ fn main() {
             
             distance += 1;
             
-            if character == text_character {
-                if character == 'v' {
-                    character_iter = character_iter_start.clone();
-                }
-                break;
-            }
-
             if character == 'v' {
                 character_iter = character_iter_start.clone();
+            }
+
+            if character == text_character {
+                break;
             }
 
         }
